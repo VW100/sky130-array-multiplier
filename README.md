@@ -2,7 +2,7 @@
 
 [![CI](https://github.com/VW100/sky130-array-multiplier/actions/workflows/ci.yml/badge.svg)](https://github.com/VW100/sky130-array-multiplier/actions/workflows/ci.yml)
 
-A 4-bit multiplier taken from Verilog to a manufacturable chip layout in the open-source SKY130 process, using only open-source tools. It is tested on all 256 input combinations, meets timing at 8 ns, and has no design-rule or layout-versus-schematic errors.
+A 4-bit multiplier taken from Verilog to a finished chip layout in the open-source SKY130 process, using only open-source tools. It is tested on all 256 input combinations, meets timing at 8 ns, and has no design-rule or layout-versus-schematic errors.
 
 <p align="center">
   <img src="report/layout_whole_die.png" width="420" alt="Finished chip layout of the multiplier, 150 by 150 micrometres">
@@ -28,7 +28,7 @@ The layout took ten place-and-route runs, starting from a 3.50 ns clock and rela
 
 ## Run the quick tests
 
-These need only Icarus Verilog and Yosys, and take under a minute on Ubuntu, Debian or WSL:
+These need only Icarus Verilog and Yosys. On Ubuntu, Debian or WSL:
 
 ```bash
 git clone https://github.com/VW100/sky130-array-multiplier.git
